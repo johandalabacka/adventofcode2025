@@ -1,0 +1,20 @@
+{
+ "environment": {
+    "node": true
+  },
+  "parser": {
+    "tsconfig": "./tsconfig.json"
+  },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "pedantic": "warn",
+    "style": "warn"
+  },
+  "rules": {
+    "func-style": ["error", "declaration"],
+    "id-length": "off",
+    "no-magic-numbers": "off",
+    "no-ternary": "off"
+  }
+}
